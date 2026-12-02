@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "postcss-scss": "^4.0.9",
-    "stylelint-config-recommended": "^19.0.0",
+    "stylelint-config-recommended": "^19.1.0",
     "stylelint-scss": "^7.5.0"
   },
   "devDependencies": {
