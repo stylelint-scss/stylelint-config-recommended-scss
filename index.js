@@ -46,6 +46,7 @@ export default {
 		'scss/at-extend-no-missing-placeholder': true,
 		'scss/at-if-no-null': true,
 		'scss/at-rule-no-unknown': true,
+    'scss/function-calculation-no-interpolation': true,
 		'scss/comment-no-empty': true,
 		'scss/declaration-nested-properties-no-divided-groups': true,
 		'scss/dollar-variable-no-missing-interpolation': true,
