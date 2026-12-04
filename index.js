@@ -48,6 +48,7 @@ export default {
 		'scss/at-rule-no-unknown': true,
 		'scss/comment-no-empty': true,
 		'scss/declaration-nested-properties-no-divided-groups': true,
+		'scss/dimension-no-non-numeric-values': true,
 		'scss/dollar-variable-no-missing-interpolation': true,
 		'scss/function-quote-no-quoted-strings-inside': true,
 		'scss/function-unquote-no-unquoted-strings-inside': true,
