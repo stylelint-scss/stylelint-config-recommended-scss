@@ -169,3 +169,9 @@ $global-variable: first global value;
   from { opacity: 0%; }
   to { opacity: 100%; }
 }
+
+.a {
+  &-1 {
+    top: 0;
+  }
+}
