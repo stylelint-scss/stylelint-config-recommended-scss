@@ -33,7 +33,7 @@
   "dependencies": {
     "postcss-scss": "^4.0.9",
     "stylelint-config-recommended": "^19.0.0",
-    "stylelint-scss": "^7.5.0"
+    "stylelint-scss": "^7.6.1"
   },
   "devDependencies": {
     "@stylelint/prettier-config": "^4.1.0",

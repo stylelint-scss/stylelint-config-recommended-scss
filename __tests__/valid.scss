@@ -169,3 +169,9 @@ $global-variable: first global value;
   from { opacity: 0%; }
   to { opacity: 100%; }
 }
+
+.selector-value {
+  border: 1px solid $local-color;
+  color: rgba(red, 0.5);
+  padding: math.div($size, 2) spacing(2);
+}
