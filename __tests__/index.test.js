@@ -69,3 +69,22 @@ describe('flags warnings with invalid scss', () => {
 		assert.equal(result.results[0].warnings[0].column, 5);
 	});
 });
+
+describe('flags warnings with an unknown property value', () => {
+	let result;
+
+	beforeEach(async () => {
+		result = await stylelint.lint({
+			code: 'a { font-style: bold; }',
+			config,
+		});
+	});
+
+	it('flags one warning', () => {
+		assert.equal(result.results[0].warnings.length, 1);
+	});
+
+	it('correct rule flagged', () => {
+		assert.equal(result.results[0].warnings[0].rule, 'scss/declaration-property-value-no-unknown');
+	});
+});
